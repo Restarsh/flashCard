@@ -1,4 +1,4 @@
-import React from React;
+import React from 'react';
 
 const Navigation = ({ onPrevious, onNext, onReset, currentIndex, totalCards }) => {
   return (
