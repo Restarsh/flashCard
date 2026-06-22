@@ -1,4 +1,4 @@
-import React from React;
+import React from 'react';
 
 const ProgressBar = ({ currentIndex, totalCards }) => {
   const progressPercent = ((currentIndex + 1) / totalCards) * 100;
