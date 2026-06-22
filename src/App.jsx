@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import flashcards from './data.js';
+import { flashcards } from './data.js';
 import Flashcard from './components/Flashcard.jsx';
 import ProgressBar from './components/ProgressBar.jsx';
 import Navigation from './components/Navigation.jsx';
